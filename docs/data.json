@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T17:01:00.821237+00:00",
+  "generated_at": "2026-12-25T09:53:22.983694+00:00",
   "data_source": "live",
   "best_deal": {
-    "as_of": "2026-12-24 17:01:00.806447+00:00",
+    "as_of": "2026-12-25 09:53:22.972096+00:00",
     "action": "WAIT \u2014 no high-quality trade abhi",
     "wait": true,
     "symbol": "INFY",
@@ -21,7 +21,7 @@
     "target2": 1091.83,
     "stop_loss": 1079.5,
     "risk_reward": "1 : 1.2",
-    "reason": "Options PCR 1.0 (neutral) \u00b7 RSI 38.2 \u00b7 EMA20<EMA50",
+    "reason": "Options PCR 1.01 (neutral) \u00b7 RSI 38.2 \u00b7 EMA20<EMA50",
     "data_source": "live",
     "data_quality": {
       "price": "live",
