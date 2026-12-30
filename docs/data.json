@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T10:18:18.964925+00:00",
+  "generated_at": "2026-12-30T17:53:04.827350+00:00",
   "data_source": "live",
   "best_deal": {
-    "as_of": "2026-12-30 10:18:18.957354+00:00",
+    "as_of": "2026-12-30 17:53:04.812013+00:00",
     "action": "WAIT \u2014 no high-quality trade abhi",
     "wait": true,
     "symbol": "RELIANCE",
     "instrument": "CE",
     "signal": "BUY",
-    "win_chance": 56.3,
-    "expected_value": 0.31,
+    "win_chance": 54.3,
+    "expected_value": 0.27,
     "quality": "C",
     "mtf_trend": "DOWN",
     "adx": 34.6,
-    "agreement": "4/4 layers bull",
+    "agreement": "3/4 layers bull",
     "confidence": 59.4,
     "score": 60.4,
     "entry": 1220.7,
@@ -21,7 +21,7 @@
     "target2": 1237.82,
     "stop_loss": 1213.37,
     "risk_reward": "1 : 1.3",
-    "reason": "Options PCR 1.04 (neutral) \u00b7 RSI 54.6 \u00b7 EMA20<EMA50",
+    "reason": "Options PCR 1.01 (neutral) \u00b7 RSI 54.6 \u00b7 EMA20<EMA50",
     "data_source": "live",
     "data_quality": {
       "price": "live",
@@ -30,20 +30,20 @@
     },
     "alternatives": [
       {
+        "symbol": "TCS",
+        "signal": "SELL",
+        "instrument": "PE",
+        "quality": "B",
+        "win_probability": 50.6,
+        "expected_value": 0.18
+      },
+      {
         "symbol": "FINNIFTY",
         "signal": "SELL",
         "instrument": "PE",
         "quality": "B",
         "win_probability": 48.7,
         "expected_value": 0.14
-      },
-      {
-        "symbol": "TCS",
-        "signal": "SELL",
-        "instrument": "PE",
-        "quality": "B",
-        "win_probability": 48.5,
-        "expected_value": 0.13
       }
     ],
     "disclaimer": "Probabilistic signal, NOT guaranteed financial advice. No profit or accuracy guarantee. Trade at your own risk. Paper trading recommended.",
@@ -2478,9 +2478,9 @@
     {
       "symbol": "SENSEX",
       "name": "BSE SENSEX",
-      "last_price": 81530.51,
-      "change": -3490.51,
-      "change_pct": -4.11,
+      "last_price": 81642.69,
+      "change": -3378.33,
+      "change_pct": -3.97,
       "source": "live"
     },
     {
